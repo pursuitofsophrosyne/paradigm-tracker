@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T17:38:52.716797",
+  "updated_at": "2026-12-07T04:04:45.150563",
   "themes": [
     {
       "id": "ai_infra",
@@ -11,7 +11,7 @@
         "bernstein_label": "역발상 → 긍정적 서프라이즈",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -23.04,
+        "avg_mom_3m": -24.77,
         "avg_eps_surprise": 2.73
       },
       "stocks": [
@@ -297,10 +297,10 @@
           "type": "한국 상장",
           "sig": "WATCH",
           "price": {
-            "price": 188800.0,
-            "change_1d": -46.29,
-            "mom_3m": -24.5,
-            "rsi": 44.7
+            "price": 188400.0,
+            "change_1d": -42.74,
+            "mom_3m": -26.3,
+            "rsi": 44.6
           },
           "financials": {
             "per": null,
@@ -327,10 +327,10 @@
           "type": "한국 상장",
           "sig": "GROWTH",
           "price": {
-            "price": 1253000.0,
-            "change_1d": -45.47,
-            "mom_3m": -21.5,
-            "rsi": 50.4
+            "price": 1239000.0,
+            "change_1d": -40.14,
+            "mom_3m": -24.8,
+            "rsi": 49.6
           },
           "financials": {
             "per": null,
@@ -357,10 +357,10 @@
           "type": "한국 상장",
           "sig": "GROWTH",
           "price": {
-            "price": 169100.0,
-            "change_1d": -44.38,
-            "mom_3m": -19.7,
-            "rsi": 47.1
+            "price": 168700.0,
+            "change_1d": -40.39,
+            "mom_3m": -26.7,
+            "rsi": 46.9
           },
           "financials": {
             "per": null,
@@ -413,8 +413,8 @@
           "sig": "GROWTH",
           "price": {
             "price": 76800.0,
-            "change_1d": -42.56,
-            "mom_3m": -27.5,
+            "change_1d": -36.48,
+            "mom_3m": -30.9,
             "rsi": 47.6
           },
           "financials": {
@@ -447,7 +447,7 @@
         "bernstein_label": "긍정적 어닝 서프라이즈 모델",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -18.71,
+        "avg_mom_3m": -19.12,
         "avg_eps_surprise": 9.13
       },
       "stocks": [
@@ -733,10 +733,10 @@
           "type": "한국 상장",
           "sig": "GROWTH",
           "price": {
-            "price": 1253000.0,
-            "change_1d": -45.47,
-            "mom_3m": -21.5,
-            "rsi": 50.4
+            "price": 1238000.0,
+            "change_1d": -40.19,
+            "mom_3m": -24.8,
+            "rsi": 49.5
           },
           "financials": {
             "per": null,
@@ -763,10 +763,10 @@
           "type": "한국 상장",
           "sig": "WATCH",
           "price": {
-            "price": 188800.0,
-            "change_1d": -46.29,
-            "mom_3m": -24.5,
-            "rsi": 44.7
+            "price": 188200.0,
+            "change_1d": -42.8,
+            "mom_3m": -26.3,
+            "rsi": 44.5
           },
           "financials": {
             "per": null,
@@ -793,10 +793,10 @@
           "type": "한국 상장",
           "sig": "GROWTH",
           "price": {
-            "price": 155700.0,
-            "change_1d": -34.99,
-            "mom_3m": -18.9,
-            "rsi": 57.7
+            "price": 156300.0,
+            "change_1d": -31.15,
+            "mom_3m": -20.0,
+            "rsi": 57.9
           },
           "financials": {
             "per": null,
@@ -823,10 +823,10 @@
           "type": "한국 상장",
           "sig": "GROWTH",
           "price": {
-            "price": 2167000.0,
-            "change_1d": -37.87,
-            "mom_3m": -20.5,
-            "rsi": 57.6
+            "price": 2222000.0,
+            "change_1d": -34.26,
+            "mom_3m": -18.7,
+            "rsi": 59.0
           },
           "financials": {
             "per": null,
@@ -853,10 +853,10 @@
           "type": "한국 상장",
           "sig": "WATCH",
           "price": {
-            "price": 49500.0,
-            "change_1d": -50.1,
-            "mom_3m": -37.5,
-            "rsi": 49.8
+            "price": 49750.0,
+            "change_1d": -47.96,
+            "mom_3m": -37.2,
+            "rsi": 50.2
           },
           "financials": {
             "per": null,
@@ -888,7 +888,7 @@
         "bernstein_label": "역발상 투자 단계",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -17.78,
+        "avg_mom_3m": -17.93,
         "avg_eps_surprise": -29.82
       },
       "stocks": [
@@ -1174,10 +1174,10 @@
           "type": "한국 상장",
           "sig": "GROWTH",
           "price": {
-            "price": 721000.0,
-            "change_1d": -32.49,
-            "mom_3m": -31.1,
-            "rsi": 53.6
+            "price": 712000.0,
+            "change_1d": -32.13,
+            "mom_3m": -32.5,
+            "rsi": 52.0
           },
           "financials": {
             "per": null,
@@ -1230,7 +1230,7 @@
           "sig": "WATCH",
           "price": {
             "price": 592.0,
-            "change_1d": -57.07,
+            "change_1d": -54.29,
             "mom_3m": 9.2,
             "rsi": 58.2
           },
@@ -1260,7 +1260,7 @@
           "sig": "WATCH",
           "price": {
             "price": 14790.0,
-            "change_1d": 10.62,
+            "change_1d": 15.55,
             "mom_3m": 22.6,
             "rsi": 52.2
           },
@@ -1290,7 +1290,7 @@
           "sig": "GROWTH",
           "price": {
             "price": 57100.0,
-            "change_1d": -53.2,
+            "change_1d": -48.88,
             "mom_3m": -0.5,
             "rsi": 59.0
           },
@@ -1324,7 +1324,7 @@
         "bernstein_label": "역발상 투자 단계",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -19.52,
+        "avg_mom_3m": -18.52,
         "avg_eps_surprise": 7.19
       },
       "stocks": [
@@ -1610,10 +1610,10 @@
           "type": "한국 상장",
           "sig": "WATCH",
           "price": {
-            "price": 70200.0,
-            "change_1d": -35.54,
-            "mom_3m": -21.1,
-            "rsi": 43.3
+            "price": 73100.0,
+            "change_1d": -31.3,
+            "mom_3m": -21.0,
+            "rsi": 49.2
           },
           "financials": {
             "per": null,
@@ -1640,10 +1640,10 @@
           "type": "한국 상장",
           "sig": "WATCH",
           "price": {
-            "price": 44350.0,
-            "change_1d": -18.62,
-            "mom_3m": -17.6,
-            "rsi": 37.7
+            "price": 45500.0,
+            "change_1d": -15.74,
+            "mom_3m": -16.2,
+            "rsi": 43.9
           },
           "financials": {
             "per": null,
@@ -1670,10 +1670,10 @@
           "type": "한국 상장",
           "sig": "WATCH",
           "price": {
-            "price": 14740.0,
-            "change_1d": -5.93,
-            "mom_3m": -0.5,
-            "rsi": 47.7
+            "price": 15640.0,
+            "change_1d": 2.09,
+            "mom_3m": 6.0,
+            "rsi": 58.5
           },
           "financials": {
             "per": null,
