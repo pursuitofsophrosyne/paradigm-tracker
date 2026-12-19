@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:35:32.811009",
+  "updated_at": "2026-12-19T01:56:02.979859",
   "themes": [
     {
       "id": "ai_infra",
@@ -11,7 +11,7 @@
         "bernstein_label": "역발상 → 긍정적 서프라이즈",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -24.42,
+        "avg_mom_3m": -23.12,
         "avg_eps_surprise": 2.82
       },
       "stocks": [
@@ -22,10 +22,10 @@
           "type": "미국 대형",
           "sig": "GROWTH",
           "price": {
-            "price": 136.03,
-            "change_1d": -35.44,
-            "mom_3m": -40.6,
-            "rsi": 42.9
+            "price": 141.22,
+            "change_1d": -32.97,
+            "mom_3m": -39.4,
+            "rsi": 43.8
           },
           "financials": {
             "per": null,
@@ -77,10 +77,10 @@
           "type": "미국 대형",
           "sig": "GROWTH",
           "price": {
-            "price": 497.0,
-            "change_1d": -7.51,
-            "mom_3m": -20.3,
-            "rsi": 55.3
+            "price": 512.84,
+            "change_1d": -4.56,
+            "mom_3m": -17.6,
+            "rsi": 56.9
           },
           "financials": {
             "per": null,
@@ -132,10 +132,10 @@
           "type": "미국 대형",
           "sig": "GROWTH",
           "price": {
-            "price": 385.43,
-            "change_1d": -6.3,
-            "mom_3m": 5.7,
-            "rsi": 65.5
+            "price": 391.05,
+            "change_1d": -4.93,
+            "mom_3m": 7.3,
+            "rsi": 67.0
           },
           "financials": {
             "per": null,
@@ -187,10 +187,10 @@
           "type": "미국 대형",
           "sig": "GROWTH",
           "price": {
-            "price": 351.1,
-            "change_1d": -24.02,
-            "mom_3m": -22.3,
-            "rsi": 48.2
+            "price": 355.06,
+            "change_1d": -23.17,
+            "mom_3m": -19.8,
+            "rsi": 50.0
           },
           "financials": {
             "per": null,
@@ -242,10 +242,10 @@
           "type": "미국 중소형",
           "sig": "GROWTH",
           "price": {
-            "price": 171.12,
-            "change_1d": -44.9,
-            "mom_3m": -34.8,
-            "rsi": 55.6
+            "price": 175.2,
+            "change_1d": -43.59,
+            "mom_3m": -31.4,
+            "rsi": 58.6
           },
           "financials": {
             "per": null,
@@ -299,8 +299,8 @@
           "price": {
             "price": 178100.0,
             "change_1d": -50.87,
-            "mom_3m": -29.4,
-            "rsi": 43.2
+            "mom_3m": -29.5,
+            "rsi": 42.7
           },
           "financials": {
             "per": null,
@@ -329,8 +329,8 @@
           "price": {
             "price": 1225000.0,
             "change_1d": -54.38,
-            "mom_3m": -30.4,
-            "rsi": 49.7
+            "mom_3m": -29.8,
+            "rsi": 49.8
           },
           "financials": {
             "per": null,
@@ -359,8 +359,8 @@
           "price": {
             "price": 177800.0,
             "change_1d": -43.65,
-            "mom_3m": -20.5,
-            "rsi": 54.2
+            "mom_3m": -21.2,
+            "rsi": 53.1
           },
           "financials": {
             "per": null,
@@ -414,8 +414,8 @@
           "price": {
             "price": 77700.0,
             "change_1d": -36.0,
-            "mom_3m": -27.2,
-            "rsi": 49.8
+            "mom_3m": -26.7,
+            "rsi": 49.2
           },
           "financials": {
             "per": null,
@@ -447,7 +447,7 @@
         "bernstein_label": "긍정적 어닝 서프라이즈 모델",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -16.54,
+        "avg_mom_3m": -17.14,
         "avg_eps_surprise": 9.13
       },
       "stocks": [
@@ -458,10 +458,10 @@
           "type": "미국 대형",
           "sig": "GROWTH",
           "price": {
-            "price": 1064.43,
-            "change_1d": -2.54,
-            "mom_3m": 0.5,
-            "rsi": 61.6
+            "price": 1054.31,
+            "change_1d": -3.47,
+            "mom_3m": -0.7,
+            "rsi": 59.0
           },
           "financials": {
             "per": null,
@@ -513,10 +513,10 @@
           "type": "미국 대형",
           "sig": "GROWTH",
           "price": {
-            "price": 137.97,
-            "change_1d": -15.75,
-            "mom_3m": -1.7,
-            "rsi": 57.2
+            "price": 139.86,
+            "change_1d": -14.59,
+            "mom_3m": -3.8,
+            "rsi": 55.0
           },
           "financials": {
             "per": null,
@@ -568,10 +568,10 @@
           "type": "미국 대형",
           "sig": "GROWTH",
           "price": {
-            "price": 811.11,
-            "change_1d": -26.91,
-            "mom_3m": -14.6,
-            "rsi": 55.5
+            "price": 817.66,
+            "change_1d": -26.32,
+            "mom_3m": -14.9,
+            "rsi": 54.7
           },
           "financials": {
             "per": null,
@@ -623,10 +623,10 @@
           "type": "미국 대형",
           "sig": "GROWTH",
           "price": {
-            "price": 174.3,
-            "change_1d": -7.36,
-            "mom_3m": -6.1,
-            "rsi": 55.4
+            "price": 172.85,
+            "change_1d": -8.13,
+            "mom_3m": -7.6,
+            "rsi": 53.1
           },
           "financials": {
             "per": null,
@@ -678,10 +678,10 @@
           "type": "미국 대형",
           "sig": "WATCH",
           "price": {
-            "price": 107.07,
-            "change_1d": -20.72,
-            "mom_3m": 4.2,
-            "rsi": 61.7
+            "price": 107.15,
+            "change_1d": -20.66,
+            "mom_3m": 2.7,
+            "rsi": 60.7
           },
           "financials": {
             "per": null,
@@ -735,8 +735,8 @@
           "price": {
             "price": 1225000.0,
             "change_1d": -54.38,
-            "mom_3m": -30.4,
-            "rsi": 49.7
+            "mom_3m": -29.8,
+            "rsi": 49.8
           },
           "financials": {
             "per": null,
@@ -765,8 +765,8 @@
           "price": {
             "price": 178100.0,
             "change_1d": -50.87,
-            "mom_3m": -29.4,
-            "rsi": 43.2
+            "mom_3m": -29.5,
+            "rsi": 42.7
           },
           "financials": {
             "per": null,
@@ -795,8 +795,8 @@
           "price": {
             "price": 154900.0,
             "change_1d": -35.99,
-            "mom_3m": -24.1,
-            "rsi": 55.2
+            "mom_3m": -23.3,
+            "rsi": 57.3
           },
           "financials": {
             "per": null,
@@ -825,7 +825,7 @@
           "price": {
             "price": 2189000.0,
             "change_1d": -40.73,
-            "mom_3m": -22.0,
+            "mom_3m": -23.5,
             "rsi": 56.9
           },
           "financials": {
@@ -855,8 +855,8 @@
           "price": {
             "price": 50400.0,
             "change_1d": -49.4,
-            "mom_3m": -41.8,
-            "rsi": 48.9
+            "mom_3m": -41.0,
+            "rsi": 52.7
           },
           "financials": {
             "per": null,
@@ -888,7 +888,7 @@
         "bernstein_label": "역발상 투자 단계",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -21.53,
+        "avg_mom_3m": -22.43,
         "avg_eps_surprise": -29.82
       },
       "stocks": [
@@ -899,10 +899,10 @@
           "type": "미국 중소형",
           "sig": "GROWTH",
           "price": {
-            "price": 56.78,
-            "change_1d": -47.05,
-            "mom_3m": -21.1,
-            "rsi": 51.4
+            "price": 59.93,
+            "change_1d": -44.12,
+            "mom_3m": -18.8,
+            "rsi": 51.3
           },
           "financials": {
             "per": null,
@@ -954,10 +954,10 @@
           "type": "미국 중소형",
           "sig": "GROWTH",
           "price": {
-            "price": 25.73,
-            "change_1d": -68.1,
-            "mom_3m": -59.6,
-            "rsi": 42.4
+            "price": 28.12,
+            "change_1d": -65.14,
+            "mom_3m": -58.1,
+            "rsi": 42.9
           },
           "financials": {
             "per": null,
@@ -1009,9 +1009,9 @@
           "type": "미국 중소형",
           "sig": "WATCH",
           "price": {
-            "price": 9.36,
-            "change_1d": -59.04,
-            "mom_3m": -42.4,
+            "price": 10.82,
+            "change_1d": -52.65,
+            "mom_3m": -40.4,
             "rsi": 43.9
           },
           "financials": {
@@ -1064,10 +1064,10 @@
           "type": "미국 중소형",
           "sig": "WATCH",
           "price": {
-            "price": 135.15,
-            "change_1d": -34.2,
-            "mom_3m": -6.5,
-            "rsi": 59.8
+            "price": 136.01,
+            "change_1d": -33.78,
+            "mom_3m": -9.8,
+            "rsi": 57.7
           },
           "financials": {
             "per": null,
@@ -1119,10 +1119,10 @@
           "type": "미국 중소형",
           "sig": "WATCH",
           "price": {
-            "price": 32.92,
-            "change_1d": -39.26,
-            "mom_3m": -29.9,
-            "rsi": 50.7
+            "price": 33.49,
+            "change_1d": -38.22,
+            "mom_3m": -32.9,
+            "rsi": 49.4
           },
           "financials": {
             "per": null,
@@ -1176,8 +1176,8 @@
           "price": {
             "price": 627000.0,
             "change_1d": -47.27,
-            "mom_3m": -39.9,
-            "rsi": 37.6
+            "mom_3m": -42.8,
+            "rsi": 36.5
           },
           "financials": {
             "per": null,
@@ -1231,8 +1231,8 @@
           "price": {
             "price": 592.0,
             "change_1d": -49.87,
-            "mom_3m": 0.5,
-            "rsi": 43.2
+            "mom_3m": 3.1,
+            "rsi": 44.2
           },
           "financials": {
             "per": null,
@@ -1261,8 +1261,8 @@
           "price": {
             "price": 14790.0,
             "change_1d": 33.73,
-            "mom_3m": 12.9,
-            "rsi": 54.1
+            "mom_3m": 9.8,
+            "rsi": 55.1
           },
           "financials": {
             "per": null,
@@ -1291,8 +1291,8 @@
           "price": {
             "price": 57100.0,
             "change_1d": -40.52,
-            "mom_3m": -7.8,
-            "rsi": 55.1
+            "mom_3m": -12.0,
+            "rsi": 55.6
           },
           "financials": {
             "per": null,
@@ -1324,7 +1324,7 @@
         "bernstein_label": "역발상 투자 단계",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -15.75,
+        "avg_mom_3m": -18.39,
         "avg_eps_surprise": 7.19
       },
       "stocks": [
@@ -1335,10 +1335,10 @@
           "type": "미국 중소형",
           "sig": "VALUE",
           "price": {
-            "price": 35.0,
-            "change_1d": -38.1,
-            "mom_3m": -14.1,
-            "rsi": 61.6
+            "price": 36.72,
+            "change_1d": -35.07,
+            "mom_3m": -18.4,
+            "rsi": 58.0
           },
           "financials": {
             "per": null,
@@ -1390,10 +1390,10 @@
           "type": "미국 중소형",
           "sig": "VALUE",
           "price": {
-            "price": 12.4,
-            "change_1d": -41.92,
-            "mom_3m": -24.9,
-            "rsi": 61.0
+            "price": 13.21,
+            "change_1d": -38.16,
+            "mom_3m": -31.9,
+            "rsi": 55.2
           },
           "financials": {
             "per": null,
@@ -1445,10 +1445,10 @@
           "type": "미국 대형",
           "sig": "WATCH",
           "price": {
-            "price": 282.11,
-            "change_1d": 13.25,
-            "mom_3m": 21.9,
-            "rsi": 64.9
+            "price": 276.58,
+            "change_1d": 11.03,
+            "mom_3m": 16.8,
+            "rsi": 58.9
           },
           "financials": {
             "per": null,
@@ -1500,10 +1500,10 @@
           "type": "미국 중소형",
           "sig": "VALUE",
           "price": {
-            "price": 10.0,
-            "change_1d": -59.5,
-            "mom_3m": -43.1,
-            "rsi": 54.6
+            "price": 10.42,
+            "change_1d": -57.8,
+            "mom_3m": -47.3,
+            "rsi": 49.8
           },
           "financials": {
             "per": null,
@@ -1555,10 +1555,10 @@
           "type": "미국 중소형",
           "sig": "VALUE",
           "price": {
-            "price": 5.9,
-            "change_1d": -45.17,
-            "mom_3m": -35.0,
-            "rsi": 54.5
+            "price": 6.18,
+            "change_1d": -42.57,
+            "mom_3m": -37.2,
+            "rsi": 51.0
           },
           "financials": {
             "per": null,
@@ -1612,8 +1612,8 @@
           "price": {
             "price": 72500.0,
             "change_1d": -24.4,
-            "mom_3m": -18.4,
-            "rsi": 47.1
+            "mom_3m": -17.2,
+            "rsi": 48.9
           },
           "financials": {
             "per": null,
@@ -1642,8 +1642,8 @@
           "price": {
             "price": 45850.0,
             "change_1d": -14.3,
-            "mom_3m": -13.4,
-            "rsi": 46.2
+            "mom_3m": -14.1,
+            "rsi": 47.1
           },
           "financials": {
             "per": null,
@@ -1672,8 +1672,8 @@
           "price": {
             "price": 15010.0,
             "change_1d": 0.0,
-            "mom_3m": 1.0,
-            "rsi": 45.7
+            "mom_3m": 2.2,
+            "rsi": 48.8
           },
           "financials": {
             "per": null,
