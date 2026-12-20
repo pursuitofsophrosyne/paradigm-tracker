@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:56:02.979859",
+  "updated_at": "2026-12-19T14:51:42.926731",
   "themes": [
     {
       "id": "ai_infra",
@@ -11,7 +11,7 @@
         "bernstein_label": "역발상 → 긍정적 서프라이즈",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -23.12,
+        "avg_mom_3m": -23.4,
         "avg_eps_surprise": 2.82
       },
       "stocks": [
@@ -24,8 +24,8 @@
           "price": {
             "price": 141.22,
             "change_1d": -32.97,
-            "mom_3m": -39.4,
-            "rsi": 43.8
+            "mom_3m": -38.3,
+            "rsi": 46.1
           },
           "financials": {
             "per": null,
@@ -79,8 +79,8 @@
           "price": {
             "price": 512.84,
             "change_1d": -4.56,
-            "mom_3m": -17.6,
-            "rsi": 56.9
+            "mom_3m": -17.8,
+            "rsi": 57.6
           },
           "financials": {
             "per": null,
@@ -135,7 +135,7 @@
             "price": 391.05,
             "change_1d": -4.93,
             "mom_3m": 7.3,
-            "rsi": 67.0
+            "rsi": 67.5
           },
           "financials": {
             "per": null,
@@ -189,8 +189,8 @@
           "price": {
             "price": 355.06,
             "change_1d": -23.17,
-            "mom_3m": -19.8,
-            "rsi": 50.0
+            "mom_3m": -21.4,
+            "rsi": 49.4
           },
           "financials": {
             "per": null,
@@ -244,8 +244,8 @@
           "price": {
             "price": 175.2,
             "change_1d": -43.59,
-            "mom_3m": -31.4,
-            "rsi": 58.6
+            "mom_3m": -33.2,
+            "rsi": 57.8
           },
           "financials": {
             "per": null,
@@ -447,7 +447,7 @@
         "bernstein_label": "긍정적 어닝 서프라이즈 모델",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -17.14,
+        "avg_mom_3m": -16.46,
         "avg_eps_surprise": 9.13
       },
       "stocks": [
@@ -460,8 +460,8 @@
           "price": {
             "price": 1054.31,
             "change_1d": -3.47,
-            "mom_3m": -0.7,
-            "rsi": 59.0
+            "mom_3m": -0.5,
+            "rsi": 59.9
           },
           "financials": {
             "per": null,
@@ -515,8 +515,8 @@
           "price": {
             "price": 139.86,
             "change_1d": -14.59,
-            "mom_3m": -3.8,
-            "rsi": 55.0
+            "mom_3m": -0.4,
+            "rsi": 58.8
           },
           "financials": {
             "per": null,
@@ -570,8 +570,8 @@
           "price": {
             "price": 817.66,
             "change_1d": -26.32,
-            "mom_3m": -14.9,
-            "rsi": 54.7
+            "mom_3m": -14.0,
+            "rsi": 56.2
           },
           "financials": {
             "per": null,
@@ -625,8 +625,8 @@
           "price": {
             "price": 172.85,
             "change_1d": -8.13,
-            "mom_3m": -7.6,
-            "rsi": 53.1
+            "mom_3m": -6.9,
+            "rsi": 53.9
           },
           "financials": {
             "per": null,
@@ -680,8 +680,8 @@
           "price": {
             "price": 107.15,
             "change_1d": -20.66,
-            "mom_3m": 2.7,
-            "rsi": 60.7
+            "mom_3m": 4.3,
+            "rsi": 61.8
           },
           "financials": {
             "per": null,
@@ -888,7 +888,7 @@
         "bernstein_label": "역발상 투자 단계",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -22.43,
+        "avg_mom_3m": -20.27,
         "avg_eps_surprise": -29.82
       },
       "stocks": [
@@ -901,8 +901,8 @@
           "price": {
             "price": 59.93,
             "change_1d": -44.12,
-            "mom_3m": -18.8,
-            "rsi": 51.3
+            "mom_3m": -16.7,
+            "rsi": 55.9
           },
           "financials": {
             "per": null,
@@ -956,8 +956,8 @@
           "price": {
             "price": 28.12,
             "change_1d": -65.14,
-            "mom_3m": -58.1,
-            "rsi": 42.9
+            "mom_3m": -55.8,
+            "rsi": 48.8
           },
           "financials": {
             "per": null,
@@ -1011,8 +1011,8 @@
           "price": {
             "price": 10.82,
             "change_1d": -52.65,
-            "mom_3m": -40.4,
-            "rsi": 43.9
+            "mom_3m": -33.4,
+            "rsi": 54.1
           },
           "financials": {
             "per": null,
@@ -1066,8 +1066,8 @@
           "price": {
             "price": 136.01,
             "change_1d": -33.78,
-            "mom_3m": -9.8,
-            "rsi": 57.7
+            "mom_3m": -5.9,
+            "rsi": 60.6
           },
           "financials": {
             "per": null,
@@ -1121,8 +1121,8 @@
           "price": {
             "price": 33.49,
             "change_1d": -38.22,
-            "mom_3m": -32.9,
-            "rsi": 49.4
+            "mom_3m": -28.7,
+            "rsi": 52.9
           },
           "financials": {
             "per": null,
@@ -1324,7 +1324,7 @@
         "bernstein_label": "역발상 투자 단계",
         "avg_eps_revision": null,
         "avg_inst_pct": null,
-        "avg_mom_3m": -18.39,
+        "avg_mom_3m": -14.01,
         "avg_eps_surprise": 7.19
       },
       "stocks": [
@@ -1337,8 +1337,8 @@
           "price": {
             "price": 36.72,
             "change_1d": -35.07,
-            "mom_3m": -18.4,
-            "rsi": 58.0
+            "mom_3m": -9.9,
+            "rsi": 64.2
           },
           "financials": {
             "per": null,
@@ -1392,8 +1392,8 @@
           "price": {
             "price": 13.21,
             "change_1d": -38.16,
-            "mom_3m": -31.9,
-            "rsi": 55.2
+            "mom_3m": -20.0,
+            "rsi": 64.2
           },
           "financials": {
             "per": null,
@@ -1447,8 +1447,8 @@
           "price": {
             "price": 276.58,
             "change_1d": 11.03,
-            "mom_3m": 16.8,
-            "rsi": 58.9
+            "mom_3m": 19.5,
+            "rsi": 62.2
           },
           "financials": {
             "per": null,
@@ -1502,8 +1502,8 @@
           "price": {
             "price": 10.42,
             "change_1d": -57.8,
-            "mom_3m": -47.3,
-            "rsi": 49.8
+            "mom_3m": -40.7,
+            "rsi": 57.1
           },
           "financials": {
             "per": null,
@@ -1557,8 +1557,8 @@
           "price": {
             "price": 6.18,
             "change_1d": -42.57,
-            "mom_3m": -37.2,
-            "rsi": 51.0
+            "mom_3m": -31.9,
+            "rsi": 57.6
           },
           "financials": {
             "per": null,
